@@ -2,7 +2,7 @@
 
 Back up native PS Vita saves to your own HTTPS WebDAV storage. Use the standalone app or install the optional LiveArea integration to access the current game's saves through the PS+ button. This is unofficial homebrew. It does not use Sony cloud storage or sync automatically.
 
-**Public beta tested on one PS Vita running 3.65 Enso with taiHEN, VitaShell and Jianguoyun WebDAV.** See the [test record](TESTING.md) for the upload and restore flow. Other firmware, providers, game revisions and cross-account restores are unverified.
+**Public beta tested on a PS Vita 1000-series (PCH-1000 series) running 3.65 Enso with taiHEN, VitaShell and Jianguoyun WebDAV.** See the [test record](TESTING.md) for the upload and restore flow. PS Vita 2000-series (PCH-2000 series) and PS TV have not been tested on real hardware. Other firmware, providers, game revisions and cross-account restores are unverified.
 
 **Back up saves to a computer before installing or restoring.** Keep an independent copy of the active tai config. Automatic rollback backups rotate. Do not rely on them as your only backup.
 
