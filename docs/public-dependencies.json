@@ -1,0 +1,62 @@
+{
+  "bzip2-1.0.8-1-vita.pkg.tar.xz": {
+    "url": "https://github.com/vitasdk/vitasdk-autobuild/releases/download/packages-2026.08-snapshot-20260813.3.1/bzip2-1.0.8-1-vita.pkg.tar.xz",
+    "sha256": "ff1c763b8060d959d7efe8784e3382b343da9394246ae54e5e588ba3f93f80bc"
+  },
+  "curl-mbedtls-8.21.0-1-vita.pkg.tar.xz": {
+    "url": "https://github.com/vitasdk/vitasdk-autobuild/releases/download/packages-2026.08-snapshot-20260813.3.1/curl-mbedtls-8.21.0-1-vita.pkg.tar.xz",
+    "sha256": "0cd7c8a9b020cb64736b38aced9bbcbc8527f4f7326564e930c0d743abab79e2"
+  },
+  "freetype-2.14.3-1-vita.pkg.tar.xz": {
+    "url": "https://github.com/vitasdk/vitasdk-autobuild/releases/download/packages-2026.08-snapshot-20260813.3.1/freetype-2.14.3-1-vita.pkg.tar.xz",
+    "sha256": "bbde501dd2164bb93c6e3391c8568e41540d352e4084ff30241635852faa21f9"
+  },
+  "libjpeg-turbo-3.2.0-1-vita.pkg.tar.xz": {
+    "url": "https://github.com/vitasdk/vitasdk-autobuild/releases/download/packages-2026.08-snapshot-20260813.3.1/libjpeg-turbo-3.2.0-1-vita.pkg.tar.xz",
+    "sha256": "690148c215a6810858cf7221ae82063330d820631dc3a39290f9deae2214c6cb"
+  },
+  "libpng-1.6.58-1-vita.pkg.tar.xz": {
+    "url": "https://github.com/vitasdk/vitasdk-autobuild/releases/download/packages-2026.08-snapshot-20260813.3.1/libpng-1.6.58-1-vita.pkg.tar.xz",
+    "sha256": "406cd2be64eef856b5d0f82dc4ae9dfab831206bcaa87efd960db5c2c5153324"
+  },
+  "libvita2d-0.0.0.r188.ga8f15ab-1-vita.pkg.tar.xz": {
+    "url": "https://github.com/vitasdk/vitasdk-autobuild/releases/download/packages-2026.08-snapshot-20260813.3.1/libvita2d-0.0.0.r188.ga8f15ab-1-vita.pkg.tar.xz",
+    "sha256": "8e6df850d114db3c652f1c0696c0fff4d78f9a15582407a63450f88566ab9363"
+  },
+  "libzip-1.11.4-1-vita.pkg.tar.xz": {
+    "url": "https://github.com/vitasdk/vitasdk-autobuild/releases/download/packages-2026.08-snapshot-20260813.3.1/libzip-1.11.4-1-vita.pkg.tar.xz",
+    "sha256": "43e036bdd1a605a9fa00b3bc7ec20b8c30972427d1f66ea58445abb9e3c8a962"
+  },
+  "mbedtls-3.6.5-1-vita.pkg.tar.xz": {
+    "url": "https://github.com/vitasdk/vitasdk-autobuild/releases/download/packages-2026.08-snapshot-20260813.3.1/mbedtls-3.6.5-1-vita.pkg.tar.xz",
+    "sha256": "ab69bb88cd7524f984f8630b9c0fc528ec907b473d3c64a10c74d295c110ff5f"
+  },
+  "openssl-1.0.2.r12304.gcd52124-1-vita.pkg.tar.xz": {
+    "url": "https://github.com/vitasdk/vitasdk-autobuild/releases/download/packages-2026.08-snapshot-20260813.3.1/openssl-1.0.2.r12304.gcd52124-1-vita.pkg.tar.xz",
+    "sha256": "b7c9327fcb14fb8cafe9957803dd6de0df8b88e8654fc29fbf297e118d81f95c"
+  },
+  "xz-5.8.3-1-vita.pkg.tar.xz": {
+    "url": "https://github.com/vitasdk/vitasdk-autobuild/releases/download/packages-2026.08-snapshot-20260813.3.1/xz-5.8.3-1-vita.pkg.tar.xz",
+    "sha256": "73defa6831f558c16fb1780a357518916c9ea8f9074f6e25e6f4d9c9aaddc4fb"
+  },
+  "zlib-1.3.2-2-vita.pkg.tar.xz": {
+    "url": "https://github.com/vitasdk/vitasdk-autobuild/releases/download/packages-2026.08-snapshot-20260813.3.1/zlib-1.3.2-2-vita.pkg.tar.xz",
+    "sha256": "755ed18e2de5344023c17f8aa1b1a48cd729c3cdf6e0e4a186fdb7e001255e1c"
+  },
+  "zstd-1.5.7-1-vita.pkg.tar.xz": {
+    "url": "https://github.com/vitasdk/vitasdk-autobuild/releases/download/packages-2026.08-snapshot-20260813.3.1/zstd-1.5.7-1-vita.pkg.tar.xz",
+    "sha256": "938ca2107cd664bcffa18fd8b14e4b221cf08b63b521619782b92658e3e17fa7"
+  },
+  "component.zip": {
+    "url": "https://codeload.github.com/Princess-of-Sleeping/vitasdk-paf-component/zip/9a68b07aa2d7247a756765bf154f292cda20aed3",
+    "sha256": "423eb455278869d3c6c46b1d37b2f93c74d6dd2df5c37073f3f19e2398b1b6c7"
+  },
+  "headers.zip": {
+    "url": "https://codeload.github.com/GrapheneCt/ScePaf-RE/zip/b76d6ae00516b107d37e7e8a1a16211e3b729a07",
+    "sha256": "a456d8022850b2c217e892d6eeca7298449fd41dca0bf1cf879f9d7fe4a92af6"
+  },
+  "cacert.pem": {
+    "url": "https://curl.se/ca/cacert-2026-12-03.pem",
+    "sha256": "e356a5219f234da64b8589947e3a6f1ed9fc0906358c8d354d804bf3c0ff2f12"
+  }
+}

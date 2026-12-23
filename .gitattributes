@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.png binary
+*.zip binary
+*.vpk binary
+*.suprx binary
+licenses/*.txt -text -whitespace
+app/sce_sys/livearea/contents/template.xml -text
