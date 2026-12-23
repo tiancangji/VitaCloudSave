@@ -39,11 +39,12 @@ Manual WebDAV save backups for PS Vita, accessible from the LiveArea PS+ button 
 
 | 项目 | 2.1.6 实测范围 |
 | --- | --- |
-| 掌机 | PS Vita，3.65 Enso，taiHEN，使用 VitaShell 安装 |
+| 掌机 | PS Vita 1000 型（PCH-1000 系列），3.65 Enso，taiHEN，使用 VitaShell 安装 |
 | 云端 | 坚果云 HTTPS WebDAV，`dav.jianguoyun.com` |
 | 示例游戏 | 《真 流行り神》 `PCSG00380` |
 | 实机记录 | 独立应用游戏列表、PS+ 同步页、上传、云端历史、本机备份列表、下载及恢复。详见[测试记录](docs/TESTING.md)。 |
 
+- PS Vita 2000 型（PCH-2000 系列）和 PS TV 尚未进行真机验证。
 - 面向原生 PS Vita 游戏，扫描 `ux0:user/00/savedata/`。先在目标机上进入游戏创建存档并退出。其他固件、跨账号、跨区和不同游戏版本之间的恢复未经确认。
 - 服务需要支持 HTTPS WebDAV、PROPFIND、MKCOL、MOVE 等操作。浮层要求 Basic 认证。[服务要求](docs/WEBDAV.md)
 - 单份 ZIP 和解压后总量分别限制为 128 MiB。下载、回滚备份和恢复需要额外空间。写入期间请勿关机。
